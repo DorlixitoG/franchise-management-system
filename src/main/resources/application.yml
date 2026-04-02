@@ -4,7 +4,7 @@ spring:
   
   data:
     mongodb:
-      uri: mongodb+srv://Dorlixito:T3MBh5D8XYLeHK2a@cluster0.xw315ic.mongodb.net/?appName=Cluster0
+      uri: mongodb+srv://<USUARIO>:<CONTRASEÑA>@cluster0.xw315ic.mongodb.net/?appName=Cluster0
       database: franchise_db
       auto-index-creation: true
 

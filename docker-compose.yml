@@ -10,7 +10,7 @@ services:
       - "8080:8080"
     environment:
       # La aplicación se conecta a MongoDB Atlas (no local)
-      SPRING_DATA_MONGODB_URI: mongodb+srv://Dorlixito:T3MBh5D8XYLeHK2a@cluster0.xw315ic.mongodb.net/?appName=Cluster0
+      SPRING_DATA_MONGODB_URI: mongodb+srv://<USUARIO>:<CONTRASEÑA>@cluster0.xw315ic.mongodb.net/?appName=Cluster0
       SPRING_DATA_MONGODB_DATABASE: franchise_db
       LOGGING_LEVEL_ROOT: INFO
       LOGGING_LEVEL_COM_ACCENTURE_FRANCHISE: DEBUG
