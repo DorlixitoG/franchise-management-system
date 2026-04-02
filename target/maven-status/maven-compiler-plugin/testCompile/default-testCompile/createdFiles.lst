@@ -1,0 +1,5 @@
+com\accenture\franchise\controller\FranchiseControllerTest.class
+com\accenture\franchise\service\BranchServiceTest.class
+com\accenture\franchise\service\FranchiseServiceTest.class
+com\accenture\franchise\repository\RepositoryTest.class
+com\accenture\franchise\controller\BranchControllerTest.class

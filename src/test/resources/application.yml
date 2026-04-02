@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      database: franchise_db_test   # base de datos de prueba (opcional)
+
+de:
+  flapdoodle:
+    mongodb:
+      embedded:
+        version: 4.0.2             # versión de Mongo embebido

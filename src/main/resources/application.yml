@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: franchise-management-system
+  
+  data:
+    mongodb:
+      uri: mongodb+srv://Dorlixito:T3MBh5D8XYLeHK2a@cluster0.xw315ic.mongodb.net/?appName=Cluster0
+      database: franchise_db
+      auto-index-creation: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.accenture.franchise: DEBUG
+    org.springframework.data.mongodb: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
